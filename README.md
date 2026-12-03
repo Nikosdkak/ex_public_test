@@ -1,4 +1,3 @@
-# ex\_public\_test
-
-nikos test
-
+# ex_public_test
+my first readme
+nikos
